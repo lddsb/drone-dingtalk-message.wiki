@@ -1,1 +1,1 @@
-Welcome to the drone-dingtalk-message wiki!
+[在GitLab中使用drone-dingtalk-message](https://zmcdbp.com/drone-dingtalk-message-use-in-gitlab-ci/)
